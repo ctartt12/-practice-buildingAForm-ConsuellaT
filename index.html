@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback form example</title>
+    <link type="text/css" rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h1 class="title">This is a feedback form</h1>
+    <p>Please enter information</p>
+    <form>
+        <fieldset id="contact">
+            <legend>Contact Info</legend>
+            <!-- full name (text input) -->
+            <div class="contact-wrapper">
+                <label for="firstName">Full name</label>
+                <input name="firstName" type="text" placeholder="Full name" />
+                <!-- email address (email input) -->
+                <label for="emailInput">Email</label>
+                <input name="emailInput" type="email" placeholder="Email address" />
+                <!-- phone number (tel input) -->
+                <label for="phoneNumber">Phone</label>
+                <input name="phoneNumber" type="tel" placeholder="Gimme dem digits >:]" />
+                <!-- password (password input) -->
+                <label for="passwordInput">Password</label>
+                <input name="passswordInput" type="password" placeholder="Password" />
+                <!-- feedback category (select input) -->
+                <label for="categorySelect">Feedback category</label>
+                <select name="categorySelect">
+                    <option value="website">Website feedback</option>
+                    <option value="product">Product feedback</option>
+                    <option value="other">Other feedback</option>
+                </select>
+            </div>
+        </fieldset>
+        <!-- contact method (radio input) -->
+        <fieldset>
+            <legend>Contact method</legend>
+            <label for="contactEmail">Email</label>
+            <input type="radio" id="contactEmail" name="contactMethod" value="email" />
+            <label for="contactPhone">Phone</label>
+            <input type="radio" id="contactPhone" name="contactMethod" value="phone" />
+            <label for="contactMail">Mail</label>
+            <input type="radio" id="contactMail" name="contactMethod" value="mail" />
+        </fieldset>
+        <!-- features (checkbox input) -->
+        <fieldset>
+            <legend>Web design</legend>
+            <input type="checkbox" id="featureA" name="satisfaction" value="satisfactory" />
+            <label for="satisfaction">Satisfactory</label>
+            <input type="checkbox" id="featureB" name="needsWork" value="needs-work" />
+            <label for="needsWork">Needs more work</label>
+        </fieldset>
+        <!-- comments (textarea) -->
+        <fieldset>
+            <legend>User friendly</legend>
+            <input type="checkbox" id="featureA" name="satisfaction" value="satisfactory" />
+            <label for="satisfaction">Satisfactory</label>
+            <input type="checkbox" id="featureB" name="needsWork" value="needs-work" />
+            <label for="needsWork">Needs more work</label>
+        </fieldset>
+        <!-- submit button -->
+        <input type="submit" value="Submit Feedback" onclick="handleSubmit" />
+    </form>
+</body>
+
+</html>

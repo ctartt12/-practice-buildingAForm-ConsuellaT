@@ -1,0 +1,13 @@
+.title {
+    background: #63a76f;
+    border: 5px solid rgb(245, 42, 76);
+    padding: 0px;
+    font-family:serif
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+}
